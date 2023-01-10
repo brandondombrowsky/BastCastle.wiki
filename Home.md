@@ -20,7 +20,7 @@ Post a link in regular type. Post Must-Reads for everyone links in bold type.
 #### Curtain Automation
 
 - [SwitchBot Curtain](https://us.switch-bot.com/pages/switchbot-curtain)
-    - Test
+    - Hardware option for automating curtains.  Works with Home Assistant, looks like they also sell a curtain rod as well (optional, may improve performance).
 
 ### Production Arguments
 With some solid proof, is there a better solution?
