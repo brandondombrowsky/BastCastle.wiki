@@ -2,6 +2,11 @@
 
 ## References
 
+### Project Spec
+1. Upgrading my home automation systems with at least the following three things (a) A home assistant server deployed via Docker ideally in the cloud (https://www.home-assistant.io/) (b) Smart curtains to use with my new black out curtains (c) A smart central ac/heat system.
+1. Ideally integration with my existing Google Assistant, so I can use Google Assistant to invoke voice commands but have it run a home assistant routine (like "Go to bed" which then checks if my front door is locked and if it is skips trying to lock it).
+1. I think you might at least need a smart device (e.g., an outlet) and a Google Assistant device (e.g., a phone with the Google Home app). I use Kasa devices for my smart blubs, light switches, and outlets which are very cheap on [Amazon](https://www.amazon.com/s?k=kasa&crid=1UWSNR276RW4J&sprefix=kasa%2Caps%2C172&ref=nb_sb_noss_1)
+
 ### Major Software 
 - [Home Assistant](https://www.home-assistant.io/)
 - [Google Assistant Integration](https://www.home-assistant.io/integrations/google_assistant/) - Home Assistant
