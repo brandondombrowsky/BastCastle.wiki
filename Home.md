@@ -17,5 +17,10 @@ There must be 2 pull requests to enable a merge. Please be as diligent as possib
 ### Important Resources
 Post a link in regular type. Post Must-Reads for everyone links in bold type.
 
+#### Curtain Automation
+
+- [SwitchBot Curtain](https://us.switch-bot.com/pages/switchbot-curtain)
+    - Test
+
 ### Production Arguments
 With some solid proof, is there a better solution?
