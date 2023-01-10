@@ -19,6 +19,8 @@
 - [Motion Blinds](https://motionblinds.com/en/) -> maybe a different option for blackout curtains?
 - [Example](https://demo.home-assistant.io/#/lovelace/0)
     - a very pretty example of what the Home Assistant dashboard *can* look like
+#### Deploying Docker to AWS
+- [Medium Article](https://medium.com/geekculture/deploy-to-aws-docker-in-10-minutes-68a60724dcb9) - ok example
 
 ## General Notes and Thoughts
 
