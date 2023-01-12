@@ -1,5 +1,3 @@
-# Lucas's Notes
-
 ## Useful Resources
 
 ### Transmitting messages to AWS
