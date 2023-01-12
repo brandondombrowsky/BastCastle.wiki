@@ -26,6 +26,7 @@
 
 ### Lingering Questions
 - how are we going to deal with the different parts of the project? subdirectories, or different branches, or different repos?
+- how to connect devices to Home Assistant that are on a different network?
 
 ### Thoughts on steps
 1. get docker running on AWS
