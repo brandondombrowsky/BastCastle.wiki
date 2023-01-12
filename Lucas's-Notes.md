@@ -14,9 +14,9 @@
 ### Curtain Automation
 
 -  SwitchBot
-  - [SwitchBot Curtain](https://us.switch-bot.com/pages/switchbot-curtain)
-  - Hardware option for automating curtains.  Works with Home Assistant, looks like they also sell a curtain rod as well (optional, may improve performance).
-  - [Link to the Home Assistant SwitchBot integration page](https://www.home-assistant.io/integrations/switchbot/)
+    - [SwitchBot Curtain](https://us.switch-bot.com/pages/switchbot-curtain)
+    - Hardware option for automating curtains.  Works with Home Assistant, looks like they also sell a curtain rod as well (optional, may improve performance).
+    - [Link to the Home Assistant SwitchBot integration page](https://www.home-assistant.io/integrations/switchbot/)
 
 ## Questions
 - For client:
