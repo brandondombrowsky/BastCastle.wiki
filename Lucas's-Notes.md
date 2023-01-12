@@ -16,15 +16,15 @@
 ### Curtain Automation
 
 -  SwitchBot
- - [SwitchBot Curtain](https://us.switch-bot.com/pages/switchbot-curtain)
- - Hardware option for automating curtains.  Works with Home Assistant, looks like they also sell a curtain rod as well (optional, may improve performance).
- - [Link to the Home Assistant SwitchBot integration page](https://www.home-assistant.io/integrations/switchbot/)
+  - [SwitchBot Curtain](https://us.switch-bot.com/pages/switchbot-curtain)
+  - Hardware option for automating curtains.  Works with Home Assistant, looks like they also sell a curtain rod as well (optional, may improve performance).
+  - [Link to the Home Assistant SwitchBot integration page](https://www.home-assistant.io/integrations/switchbot/)
 
 ## Questions
- - For client:
-   - What is our AWS budget?  Might be some possible implementations that use services that aren't in the free tier.
-   - Is/what is the local machine that is available for use?
- - For team:  
-   - Do we need to install KVM (or some other virtualization software) and pfSense on local machine in order to connect to the VPC?
-   - How to allow access to VPC from mobile devices not on on-prem network?
-   - Should there be a direct connection on-prem between Google Assistant and IoT Devices? If so, what determines which commands go straight to devices vs. to AWS/HA? Maybe all messages should go through MQTT broker?  AWS Greengrass/Lambda locally for this as it advertises it handles local messaging as well as with the cloud?
+- For client:
+  - What is our AWS budget?  Might be some possible implementations that use services that aren't in the free tier.
+  - Is/what is the local machine that is available for use?
+- For team:  
+  - Do we need to install KVM (or some other virtualization software) and pfSense on local machine in order to connect to the VPC?
+  - How to allow access to VPC from mobile devices not on on-prem network?
+  - Should there be a direct connection on-prem between Google Assistant and IoT Devices? If so, what determines which commands go straight to devices vs. to AWS/HA? Maybe all messages should go through MQTT broker?  AWS Greengrass/Lambda locally for this as it advertises it handles local messaging as well as with the cloud?
