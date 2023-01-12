@@ -23,7 +23,7 @@
 ## Questions
 - For client:
   - What is our AWS budget?  Might be some possible implementations that use services that aren't in the free tier.
-  - Is/what is the local machine that is available for use?
+  - Is there a local machine available for use?  If so, specs?
 - For team:  
   - Do we need to install KVM (or some other virtualization software) and pfSense on local machine in order to connect to the VPC?
   - How to allow access to VPC from mobile devices not on on-prem network?
