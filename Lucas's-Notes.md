@@ -9,6 +9,10 @@
  - [Docker Hub for Mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
  - [MQTT and AWS IoT Core](https://docs.aws.amazon.com/iot/latest/developerguide/mqtt.html)
 
+#### AWS IoT Greengrass
+ - [AWS IoT Greengrass](https://docs.aws.amazon.com/greengrass/index.html)
+ - [AWS IoT Greengrass Docker Image](https://hub.docker.com/r/amazon/aws-iot-greengrass)
+
 ### Curtain Automation
 
 #### SwitchBot
