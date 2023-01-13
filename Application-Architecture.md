@@ -16,3 +16,7 @@ The development view illustrates a system from a programmer's perspective and is
 ### Process
 
 ### Use Cases
+A use case is a list of actions or event steps typically defining the interactions between a role (known in the [Unified Modeling Language](https://en.wikipedia.org/wiki/Unified_Modeling_Language) (UML) as an [actor](https://en.wikipedia.org/wiki/Actor_(UML))) and a system to achieve a goal.
+
+
+[![Screen-Shot-2023-01-12-at-12-52-01-PM.png](https://i.postimg.cc/mD795TQD/Screen-Shot-2023-01-12-at-12-52-01-PM.png)](https://postimg.cc/tZC71QvQ)
