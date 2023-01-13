@@ -18,6 +18,13 @@
     - Hardware option for automating curtains.  Works with Home Assistant, looks like they also sell a curtain rod as well (optional, may improve performance).
     - [Link to the Home Assistant SwitchBot integration page](https://www.home-assistant.io/integrations/switchbot/)
 
+### Smart Vents
+- Keen Smart Vents
+  - [Keen Smart Vents](https://keenhome.io/products/smart-vent)
+  - Found a HA blog post that said they got these to work with HA
+    - "Keen Smart Vents (can be bought at a large discount on eBay) connected to Wink Hub (they pair as generic Zigbee bulbs) and then automated via HA"
+    
+
 ## Questions
 - For client:
   - What is our AWS budget?  Might be some possible implementations that use services that aren't in the free tier.
