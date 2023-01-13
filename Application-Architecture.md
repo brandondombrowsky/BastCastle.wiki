@@ -4,6 +4,8 @@ maybe put documentation here?
 can go here for reference if we want(?)
 
 ### Physical
+![rough1 drawio](https://user-images.githubusercontent.com/73506948/212238110-1613d72f-df4a-4cd1-aea8-280b6a5b82a5.png)
+
 
 ### Logical
 The logical view is concerned with the functionality that the system provides to end-users. [UML diagrams](https://en.wikipedia.org/wiki/Unified_Modeling_Language) are used to represent the logical view, and include [class diagrams](https://en.wikipedia.org/wiki/Class_diagram), and [state diagrams](https://en.wikipedia.org/wiki/State_diagram).[[2]](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model#cite_note-Kontio05-2)
