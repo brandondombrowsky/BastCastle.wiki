@@ -11,6 +11,9 @@
   - [AWS IoT Greengrass](https://docs.aws.amazon.com/greengrass/index.html)
   - [AWS IoT Greengrass Docker Image](https://hub.docker.com/r/amazon/aws-iot-greengrass)
 
+### Connecting Mobile Device to AWS
+- [AWS Blog post on the topic](https://aws.amazon.com/blogs/networking-and-content-delivery/securely-connect-your-mobile-device-to-your-aws-environment-with-aws-client-vpn/)
+
 ### Curtain Automation
 
 -  SwitchBot
