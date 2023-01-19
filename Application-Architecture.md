@@ -9,7 +9,7 @@ can go here for reference if we want(?)
 
 ### Logical
 The logical view is concerned with the functionality that the system provides to end-users. [UML diagrams](https://en.wikipedia.org/wiki/Unified_Modeling_Language) are used to represent the logical view, and include [class diagrams](https://en.wikipedia.org/wiki/Class_diagram), and [state diagrams](https://en.wikipedia.org/wiki/State_diagram).[[2]](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model#cite_note-Kontio05-2)
-![image](https://user-images.githubusercontent.com/46425585/211991725-a91de35a-66f1-4202-8cd7-8b5d9d2dd193.png)
+![image](https://user-images.githubusercontent.com/46425585/213335189-da1b3648-6cfb-476d-bc6b-abaff4d3a618.png)
 
 ### Development
 The development view illustrates a system from a programmer's perspective and is concerned with software management. This view is also known as the implementation view. UML Diagrams used to represent the development view include the [Package diagram](https://en.wikipedia.org/wiki/Package_diagram) and the [Component diagram](https://en.wikipedia.org/wiki/Component_diagram).
