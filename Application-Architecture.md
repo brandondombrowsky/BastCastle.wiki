@@ -17,7 +17,7 @@ The development view illustrates a system from a programmer's perspective and is
 
 ### Process
 
-![Sequence diagram](https://user-images.githubusercontent.com/97656581/213537474-3b25778a-4789-479a-956d-996cdfe9c354.png)
+![Sequence diagram ](https://user-images.githubusercontent.com/97656581/213963123-3c2ab0e8-a7b2-4d4d-b91c-85b9d40b52fc.png)
 
 
 ### Use Cases
