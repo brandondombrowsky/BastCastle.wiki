@@ -41,4 +41,7 @@
   - this will show where the configuration files live
   - this directory contains `configuration.yaml`, `scripts.yaml`, `automations.yaml`, `scenes.yaml`, etc
 #### Docker Configuration Layout
-pretty sure you can just add `script !include scripts.yaml <other-script.yaml>` to `configuration.yaml` (needs testing)
+- ~~pretty sure you can just add `script !include scripts.yaml <other-script.yaml>` to `configuration.yaml` (needs testing)~~
+- use `script: !include_dir_list scripts/` to include all scripts in the `scripts/` directory
+- include `script default: !include scripts.yaml` to include the default script file
+  - still figuring out how to change default configuration
