@@ -32,3 +32,11 @@
 1. get docker running on AWS
 1. install Home Assistant^
 1. get some test devices and make sure it works
+
+## Troubleshooting
+#### Where do Home Assistant files live?
+- use `docker info` to find docker root directory
+- use `docker ps` to list docker images
+- use `docker inspect <image [homeassistant]>` to view information on an image
+  - this will show where the configuration files live
+  - this directory contains `configuration.yaml`, `scripts.yaml`, `automations.yaml`, `scenes.yaml`, etc
