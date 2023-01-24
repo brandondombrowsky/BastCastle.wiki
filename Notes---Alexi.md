@@ -40,3 +40,5 @@
 - use `docker inspect <image [homeassistant]>` to view information on an image
   - this will show where the configuration files live
   - this directory contains `configuration.yaml`, `scripts.yaml`, `automations.yaml`, `scenes.yaml`, etc
+#### Docker Configuration Layout
+pretty sure you can just add `script !include scripts.yaml <other-script.yaml>` to `configuration.yaml` (needs testing)
