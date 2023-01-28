@@ -15,6 +15,11 @@
 - [What is Docker?](https://aws.amazon.com/docker/) - AWS
 - [Install Home Assistant Container](https://www.home-assistant.io/installation/raspberrypi#install-home-assistant-container)
     - setup for containers, using Docker
+- Home Assistant: [splitting up the configuration](https://www.home-assistant.io/docs/configuration/splitting_configuration/)
+  - How to split configuration into multiple files for organization and readability
+    - nested `!include`s are valid
+    - can include whole directories (files must be `*.yaml`)
+- Home Assistant [storing secrets](https://www.home-assistant.io/docs/configuration/secrets/)
 ### Random Stuff that may be useful later
 - [Motion Blinds](https://motionblinds.com/en/) -> maybe a different option for blackout curtains?
 - [Example](https://demo.home-assistant.io/#/lovelace/0)
