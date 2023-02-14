@@ -35,6 +35,7 @@
   ghcr.io/home-assistant/home-assistant:stable`
     - This sets the time zone to Pacific
     - This generates configuration files in `~/homeassistantcontainer/`
+1. Check successful installation: `http://<ec2-instance-public-ip>:8123`
 
 ### EC2 Settings
 #### Inbound Rules
