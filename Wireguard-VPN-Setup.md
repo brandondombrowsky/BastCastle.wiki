@@ -6,7 +6,50 @@
 
 ## EC2 Settings
 
-## Example Configuration Diagram
+## Example Configuration
+#### EC2 Wireguard Configuration
+```
+# /etc/wireguard/wg0.conf
+# EC2 instance config
+
+# local settings for Endpoint A
+[Interface]
+PrivateKey = <Host A Private Key>
+Address = 10.0.0.1/32
+ListenPort = 51821
+
+# remote settings for Host B
+[Peer]
+PublicKey = <Endpoint B Public Key>
+Endpoint = <Local Server public IP>:51822
+AllowedIPs = 192.168.0.0/24
+```
+#### Local Server (Raspberry Pi) Wireguard Configuration
+```
+# /etc/wireguard/wg0.conf
+# Raspberry Pi config
+
+# local settings for Host B
+[Interface]
+PrivateKey = <Host B Private Key>
+Address = 10.0.0.2/32
+ListenPort = 51822
+
+# IP forwarding
+PreUp = sysctl -w net.ipv4.ip_forward=1
+# IP masquerading
+PreUp = iptables -t mangle -A PREROUTING -i wg0 -j MARK --set-mark 0x30
+PreUp = iptables -t nat -A POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUERADE
+PostDown = iptables -t mangle -D PREROUTING -i wg0 -j MARK --set-mark 0x30
+PostDown = iptables -t nat -D POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUERADE
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o enp2s0 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o enp2s0 -j MASQUERADE
+
+# remote settings for Endpoint A
+[Peer]
+PublicKey = <Endpoint A Public Key>
+AllowedIPs = 10.0.0.1/32
+```
 
 ## Notes
 - *can* `ping` RPi and local device IP from EC2
