@@ -4,11 +4,22 @@
     - just the `PostUp` and `PostDown` commands
 
 ## Step-by-Step
+### Pre-Setup
+#### Set up EC2 Instance
+- Name: Home Assistant
+- Application and OS Image: Ubuntu
+- Key pair: Create new key pair
+- Network Settings:
+  - Select an existing security group: `homeassistant-sg`
+
+- *Take note of public ip address*
+#### Install Docker
+#### Install Home Assistant Image
 
 ### EC2 Settings
 #### Inbound Rules
 ![image](https://user-images.githubusercontent.com/38815390/218819659-e2b7c13b-94d9-4197-be70-7327c76a4874.png)
-### Outbound Rules
+#### Outbound Rules
 ![image](https://user-images.githubusercontent.com/38815390/218819805-a16d2a80-2f3a-4975-bf6b-edec73a1914c.png)
 
 
