@@ -11,10 +11,30 @@
 - Key pair: Create new key pair
 - Network Settings:
   - Select an existing security group: `homeassistant-sg`
-
-- *Take note of public ip address*
-#### Install Docker
-#### Install Home Assistant Image
+- Launch instance
+  - *Take note of public ip address*
+  - Go to Security tab
+  - Click on security group
+  - Edit inbound rules
+  - Allow all traffic on your IP
+#### [Install Docker](https://docs.docker.com/engine/install/ubuntu/)
+1. SSH into EC2 instance
+    - Default user `ubuntu` (for now)
+1. `sudo apt-get update`
+1. `sudo apt install -y docker.io`
+1. `sudo docker run hello-world`
+  - Test the installation
+#### [Install Home Assistant Container](https://www.home-assistant.io/installation/Linux#install-home-assistant-container)
+1. `sudo docker run -d \
+  --name homeassistant \
+  --privileged \
+  --restart=unless-stopped \
+  -e TZ=America/Los_Angeles \
+  -v /homeassistantcontainer:/config \
+  --network=host \
+  ghcr.io/home-assistant/home-assistant:stable`
+    - This sets the time zone to Pacific
+    - This generates configuration files in `~/homeassistantcontainer/`
 
 ### EC2 Settings
 #### Inbound Rules
