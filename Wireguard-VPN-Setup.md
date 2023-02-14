@@ -5,9 +5,14 @@
 1. also make sure to enable port forwarding on router and allow traffic on the ports in the EC2 instance
 
 ## EC2 Settings
+### Inbound Rules
+![image](https://user-images.githubusercontent.com/38815390/218819659-e2b7c13b-94d9-4197-be70-7327c76a4874.png)
+### Outbound Rules
+![image](https://user-images.githubusercontent.com/38815390/218819805-a16d2a80-2f3a-4975-bf6b-edec73a1914c.png)
+
 
 ## Example Configuration
-#### EC2 Wireguard Configuration
+### EC2 Wireguard Configuration
 ```
 # /etc/wireguard/wg0.conf
 # EC2 instance config
@@ -24,7 +29,7 @@ PublicKey = <Endpoint B Public Key>
 Endpoint = <Local Server public IP>:51822
 AllowedIPs = 192.168.0.0/24
 ```
-#### Local Server (Raspberry Pi) Wireguard Configuration
+### Local Server (Raspberry Pi) Wireguard Configuration
 ```
 # /etc/wireguard/wg0.conf
 # Raspberry Pi config
