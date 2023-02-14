@@ -36,6 +36,19 @@
     - This sets the time zone to Pacific
     - This generates configuration files in `~/homeassistantcontainer/`
 1. Check successful installation: `http://<ec2-instance-public-ip>:8123`
+### [Wireguard Setup](https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/)
+#### EC2 Instance: Endpoint A
+##### Install Wireguard
+1. `sudo apt install wireguard`
+    - Or view alternate installations [here](https://www.wireguard.com/install/)
+##### Generate Wireguard Keys
+1. `mkdir wireguard-keys && cd wireguard-keys` (optional)
+#### Local Server: Host B
+##### Install Wireguard
+1. `sudo apt install wireguard`
+    - Or view alternate installations [here](https://www.wireguard.com/install/)
+##### Generate Wireguard Keys
+1. `mkdir wireguard-keys && cd wireguard-keys` (optional)
 
 ### EC2 Settings
 #### Inbound Rules
