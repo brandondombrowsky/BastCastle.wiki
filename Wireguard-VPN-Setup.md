@@ -4,6 +4,10 @@
     - just the `PostUp` and `PostDown` commands
 1. also make sure to enable port forwarding on router and allow traffic on the ports in the EC2 instance
 
-### Notes
+## EC2 Settings
+
+## Example Configuration Diagram
+
+## Notes
 - *can* `ping` RPi and local device IP from EC2
 - *cannot* `ping` EC2 private IP from RPi
