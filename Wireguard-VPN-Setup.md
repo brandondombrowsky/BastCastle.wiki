@@ -46,6 +46,7 @@ PreUp = iptables -t mangle -A PREROUTING -i wg0 -j MARK --set-mark 0x30
 PreUp = iptables -t nat -A POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUERADE
 PostDown = iptables -t mangle -D PREROUTING -i wg0 -j MARK --set-mark 0x30
 PostDown = iptables -t nat -D POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUERADE
+# IP Address Forwarding (How to allow local device discovery from EC2)
 PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o enp2s0 -j MASQUERADE
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o enp2s0 -j MASQUERADE
 
@@ -56,6 +57,7 @@ AllowedIPs = 10.0.0.1/32
 ```
 
 ## Notes
+- Need to add devices by IP in Home Assistant Dashboard
 - *can* `ping` RPi and local device IP from EC2
 - *cannot* `ping` EC2 private IP from RPi
 - *cannot* ping VPN addresses (`10.0.0.1/2`) from VPN devices
