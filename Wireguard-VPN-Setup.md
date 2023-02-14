@@ -3,15 +3,17 @@
 1. [How to allow access to local devices](https://serverfault.com/questions/1039643/wireguard-vpn-cant-access-internet-and-lan)
     - just the `PostUp` and `PostDown` commands
 
-## EC2 Settings
-### Inbound Rules
+## Step-by-Step
+
+### EC2 Settings
+#### Inbound Rules
 ![image](https://user-images.githubusercontent.com/38815390/218819659-e2b7c13b-94d9-4197-be70-7327c76a4874.png)
 ### Outbound Rules
 ![image](https://user-images.githubusercontent.com/38815390/218819805-a16d2a80-2f3a-4975-bf6b-edec73a1914c.png)
 
 
-## Example Configuration
-### EC2 Wireguard Configuration
+### Example Configuration
+#### EC2 Wireguard Configuration
 ```
 # /etc/wireguard/wg0.conf
 # EC2 instance config
@@ -28,7 +30,7 @@ PublicKey = <Endpoint B Public Key>
 Endpoint = <Local Server public IP>:51822
 AllowedIPs = 192.168.0.0/24
 ```
-### Local Server (Raspberry Pi) Wireguard Configuration
+#### Local Server (Raspberry Pi) Wireguard Configuration
 ```
 # /etc/wireguard/wg0.conf
 # Raspberry Pi config
@@ -56,7 +58,7 @@ PublicKey = <Endpoint A Public Key>
 AllowedIPs = 10.0.0.1/32
 ```
 
-## Notes
+### Notes
 - Need to add devices by IP in Home Assistant Dashboard
 - *can* `ping` RPi and local device IP from EC2
 - *cannot* `ping` EC2 private IP from RPi
