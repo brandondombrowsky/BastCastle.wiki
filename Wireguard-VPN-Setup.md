@@ -71,6 +71,9 @@
   - `Peer` `PublicKey` should be set to the contents of `host-b.pub` (below)
   - on a Raspberry Pi, the public IP can be found with `curl icanhazip.com`
   - `ListenPort` and `Endpoint` port can be changed, so long as they are changed in the host config as well
+#### Start up Wireguard
+1. `sudo systemctl enable wg-quick@wg0.service`
+1. `sudo systemctl start wg-quick@wg0.service`
 
 
 #### Local Server: Host B
@@ -104,7 +107,23 @@ AllowedIPs = 10.0.0.1/32
 ```
   - `PrivateKey` should be set to the contents of `host-b.key`
   - `Peer` `PublicKey` should be set to the contents of `endpoint-b.pub` (above)
-
+##### Configure Routing on Host B
+1. add lines to configuration file:
+```
+# IP forwarding
+PreUp = sysctl -w net.ipv4.ip_forward=1
+# IP masquerading
+PreUp = iptables -t mangle -A PREROUTING -i wg0 -j MARK --set-mark 0x30
+PreUp = iptables -t nat -A POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUERADE
+PostDown = iptables -t mangle -D PREROUTING -i wg0 -j MARK --set-mark 0x30
+PostDown = iptables -t nat -D POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUERADE
+# Access other local devices
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o enp2s0 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o enp2s0 -j MASQUERADE
+```
+#### Start up Wireguard
+1. `sudo systemctl enable wg-quick@wg0.service`
+1. `sudo systemctl start wg-quick@wg0.service`
 
 ### EC2 Settings
 #### Inbound Rules
