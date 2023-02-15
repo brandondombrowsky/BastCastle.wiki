@@ -72,8 +72,8 @@
   - on a Raspberry Pi, the public IP can be found with `curl icanhazip.com`
   - `ListenPort` and `Endpoint` port can be changed, so long as they are changed in the host config as well
 #### Start up Wireguard
-1. `sudo systemctl enable wg-quick@wg0.service`
-1. `sudo systemctl start wg-quick@wg0.service`
+1. `sudo systemctl enable wg-quick@<wg-config-name>.service`
+1. `sudo systemctl start wg-quick@<wg-config-name>.service`
 
 
 #### Local Server: Host B
@@ -122,8 +122,8 @@ PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEP
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o enp2s0 -j MASQUERADE
 ```
 #### Start up Wireguard
-1. `sudo systemctl enable wg-quick@wg0.service`
-1. `sudo systemctl start wg-quick@wg0.service`
+1. `sudo systemctl enable wg-quick@<wg-config-name>.service`
+1. `sudo systemctl start wg-quick@<wg-config-name>.service`
 
 ### EC2 Settings
 #### Inbound Rules
