@@ -47,6 +47,7 @@
 1. `chmod 700 endpoint-a.key`
 1. `wg genkey > endpoint-a.key`
 1. `wg pubkey < endpoint-a.key > endpoint-a.pub`
+##### Configure Wireguard on Endpoint A
 1. Make a file `/etc/wireguard/<wg-config-name>.conf`
     - I'm naming mine `alexi.conf` to differentiate if there are different connections
     - ` sudo chmod 600 /etc/wireguard/<wg config name>.conf`
@@ -67,10 +68,9 @@
   AllowedIPs = 192.168.200.0/24
   ```
   - `PrivateKey` should be set to the contents of `endpoint-a.key`
+  - `Peer` `PublicKey` should be set to the contents of `host-b.pub` (below)
   - on a Raspberry Pi, the public IP can be found with `curl icanhazip.com`
   - `ListenPort` and `Endpoint` port can be changed, so long as they are changed in the host config as well
-
-
 
 
 #### Local Server: Host B
@@ -83,6 +83,27 @@
 1. `chmod 700 host-b.key`
 1. `wg genkey > host-b.key`
 1. `wg pubkey < host-b.key > host-b.pub`
+##### Configure Wireguard on Host B
+1. Make a file `/etc/wireguard/<wg-config-name>.conf`
+    - I'm naming mine `alexi.conf` to differentiate if there are different connections
+    - ` sudo chmod 600 /etc/wireguard/<wg config name>.conf`
+1. Copy text into file:
+```
+# /etc/wireguard/<wg-config-name>.conf
+
+# local settings for Host β
+[Interface]
+PrivateKey = ABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFA=
+Address = 10.0.0.2/32
+ListenPort = 51822
+
+# remote settings for Endpoint A
+[Peer]
+PublicKey = /TOE4TKtAqVsePRVR+5AA43HkAK5DSntkOCO7nYq5xU=
+AllowedIPs = 10.0.0.1/32
+```
+  - `PrivateKey` should be set to the contents of `host-b.key`
+  - `Peer` `PublicKey` should be set to the contents of `endpoint-b.pub` (above)
 
 
 ### EC2 Settings
