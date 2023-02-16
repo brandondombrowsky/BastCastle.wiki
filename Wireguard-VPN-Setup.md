@@ -65,7 +65,7 @@
   [Peer]
   PublicKey = fE/wdxzl0klVp/IR8UcaoGUMjqaWi3jAd7KzHKFS6Ds=
   Endpoint = <local-server-public-ip>:51822
-  AllowedIPs = 192.168.200.0/24
+  AllowedIPs = 192.168.0.0/24 # Whatever subnet devices are on
   ```
   - `PrivateKey` should be set to the contents of `endpoint-a.key`
   - `Peer` `PublicKey` should be set to the contents of `host-b.pub` (below)
