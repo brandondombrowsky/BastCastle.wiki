@@ -185,3 +185,4 @@ AllowedIPs = 10.0.0.1/32
 - *cannot* ping VPN addresses (`10.0.0.1/2`) from VPN devices
   - But this seems to be as intended with NAT MASQUERADEing
 - seems that port forwarding needs to be enabled for the first connection when the service starts, but not after that
+- see [this note](https://github.com/brandondombrowsky/BastCastle/wiki/Wireguard-VPN-Setup#generate-wireguard-keys) for file setup when making wireguard keys
