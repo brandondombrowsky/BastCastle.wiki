@@ -1,4 +1,4 @@
-## Welcome to the BastCastle wiki! 
+## Welcome to the BastCastle Wiki! 
 
 This is where we will pose important questions, determine how we build issues with the plan/schedule, and build a baseline for adding issues to our GitHub page. The final piece is leaving important resource links (articles we should read, approaches worth trying, and arguments why we should consider a stronger plan/idea).
 
