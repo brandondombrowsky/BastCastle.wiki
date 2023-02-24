@@ -15,7 +15,7 @@ setting up an EC2 instance with point-to-site VPN using Wiregaurd.
 ## Documentation
 All resources and documentation used in the creation of this repo can be found on the following
 publicly accessible websites.
-- [Amazon Web Services](https://aws.amazon.com)
+- [Amazon Web Services](https://aws.amazon.com) - Used to host our server in the cloud (though feel free to choose your own cloud provider).
 - [Amazon Web Services Integration]( https://www.home-assistant.io/integrations/aws/)
 - [Custom yamllint](https://yamllint.readthedocs.io/en/stable/configuration.html)
 - [EC2 setup]( https://aws.amazon.com/ec2/)
