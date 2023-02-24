@@ -26,9 +26,10 @@ publicly accessible websites.
 - [Wireguard]( https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/)
 
 ### Products
-- [Zemismart Curtain Track](https://www.zemismart.com/products/-bcm500ds-tyw)
-- [Yale Smart Lock](https://shopyalehome.com/collections/smart-locks/products/yale-assure-lock-sl-with-wi-fi-and-bluetooth?variant=39341912981636) 
-- [Kasa Smart Plugs](https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-mini-ep10) 
-- [Lights](https://www.philips-hue.com/en-us)
+- [Zemismart Curtain Track](https://www.zemismart.com/products/-bcm500ds-tyw) - To carry blackout curtains.
+- [Yale Smart Lock](https://shopyalehome.com/collections/smart-locks/products/yale-assure-lock-sl-with-wi-fi-and-bluetooth?variant=39341912981636) - To lock the front door.
+- [Kasa Smart Plugs](https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-mini-ep10) - To power the vents
+- [Vents]() - To regulate ac/HVAC systems.
+- [Lights](https://www.philips-hue.com/en-us) - To practice with.
 
 Browse the Wiki for additional specifications on how to consume the elements within the repository.
