@@ -29,8 +29,8 @@ publicly accessible websites.
 ### Products
 - [Zemismart Curtain Track](https://www.zemismart.com/products/-bcm500ds-tyw) - To carry blackout curtains.
 - [Yale Smart Lock](https://shopyalehome.com/collections/smart-locks/products/yale-assure-lock-sl-with-wi-fi-and-bluetooth?variant=39341912981636) - To lock the front door.
-- [Kasa Smart Plugs](https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-mini-ep10) - To power the vents.
-- [Vents]() - To regulate ac/HVAC systems.
+- [Kasa Smart Plugs](https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-wi-fi-power-strip-hs300) - To power the vents.
+- [Vents](https://suncourt.com/collections/automated-airflow-control-dampers/products/zonemaster-adjustable-motorized-damper-zo206) - To regulate ac/HVAC systems.
 - [Lights](https://www.philips-hue.com/en-us) - To practice with.
 
 ### Product Demo Videos ---> ToDo: add video links of our work!
