@@ -2,7 +2,7 @@
 
 The BastCastle repo is an open-source collection of yaml scripts that integrate with Home Assistant (HA) and Google Assistant,
 within a docker, inside an AWS EC2 instance. In its current state, the code supports the following smart
-devise use cases:
+device use cases:
 - Lights
 - A curtain rod
 - A lock
@@ -23,7 +23,7 @@ publicly accessible websites.
 - [Frenck's CI](https://github.com/frenck/home-assistant-config) - BastCastle uses Frenck's open-source CI pipeline setup.
 - [Google Assistant integration]( https://www.home-assistant.io/integrations/google_assistant/) - This HA site walks you through integration with Google Assistant.
 - [Home Assistant]( https://www.home-assistant.io/) - Learn all you need to know about HA before getting started.
-- [Raspberry Pi]( https://www.raspberrypi.com/) - Optionally used locally in lieu of a cloud provider.
+- [Raspberry Pi]( https://www.raspberrypi.com/) - host local VPN server for securely connected cloud to local network
 - [Wireguard]( https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/) - Keep your HA and AWS installation safe with point to site VPN setup.
 
 ### Products
