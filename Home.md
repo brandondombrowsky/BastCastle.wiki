@@ -19,6 +19,7 @@ publicly accessible websites.
 - [Amazon Web Services](https://aws.amazon.com) - Used to host our server in the cloud (though feel free to choose your own cloud provider).
 - [Amazon Web Services integration]( https://www.home-assistant.io/integrations/aws/) - This HA site walks you through integrating HA and AWS. 
 - [Custom yamllint](https://yamllint.readthedocs.io/en/stable/configuration.html) - A default linter was used in tandem with GitHub runners, along with a few modifications.
+- [Dependabot](https://github.com/frenck/home-assistant-config/blob/master/.github/dependabot.yaml) - This was added to ensure changes to Frenck's CI pipeline automatically update the BastCastle repo.
 - [EC2 setup]( https://aws.amazon.com/ec2/) - If using AWS, this is the way to go. If using another cloud provider, use their computing method.
 - [Frenck's CI](https://github.com/frenck/home-assistant-config) - BastCastle uses Frenck's open-source CI pipeline setup.
 - [Google Assistant integration]( https://www.home-assistant.io/integrations/google_assistant/) - This HA site walks you through integration with Google Assistant.
