@@ -42,6 +42,10 @@
     - This sets the time zone to Pacific
     - This generates configuration files in `~/homeassistantcontainer/`
 1. Check successful installation: `http://<ec2-instance-public-ip>:8123`
+##### Notes
+- use `script: !include_dir_list scripts/` to include all scripts in the `scripts/` directory
+- include `script default: !include scripts.yaml` to include the default script file
+  - still figuring out how to change default configuration
 ### [Wireguard Setup](https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/)
 #### EC2 Instance: Endpoint A
 ##### Install Wireguard
