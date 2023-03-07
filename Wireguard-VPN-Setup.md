@@ -24,6 +24,12 @@
 1. `sudo apt install -y docker.io`
 1. `sudo docker run hello-world`
   - Test the installation
+##### Notes
+- use `docker info` to find docker root directory
+- use `docker ps` to list docker images
+- use `docker inspect <image [homeassistant]>` to view information on an image
+  - this will show where the configuration files live
+  - this directory contains `configuration.yaml`, `scripts.yaml`, `automations.yaml`, `scenes.yaml`, etc
 #### [Install Home Assistant Container](https://www.home-assistant.io/installation/Linux#install-home-assistant-container)
 1. `sudo docker run -d \
   --name homeassistant \
