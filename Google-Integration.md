@@ -6,3 +6,6 @@ Follow [this](https://www.juanmtech.com/how-to-integrate-google-assistant-with-h
 
 ## Exposing Scripts, Scenes, and Entities in Google
 Take a look [here](https://www.youtube.com/watch?v=h7SsPhEfNEI)
+- After making changes to HA configuration files:
+  1. Restart HA
+  1. Run "resync my devices" command with Google
