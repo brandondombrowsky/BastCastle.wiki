@@ -1,3 +1,5 @@
+See also [DuckDNS and HTTPS](https://github.com/brandondombrowsky/BastCastle/wiki/DuckDNS-and-HTTPS)
+
 ## [Google Assistant Integration](https://www.home-assistant.io/integrations/google_assistant/)
 
 This integration allows Google Home/Assistant to control devices and scripts configured in Home Assistant.
