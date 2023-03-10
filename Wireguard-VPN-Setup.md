@@ -1,7 +1,7 @@
 ## Quick Version
 1. [How to set up a Point-to-Site VPN](https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/)
 1. [How to allow access to local devices](https://serverfault.com/questions/1039643/wireguard-vpn-cant-access-internet-and-lan)
-    - just the `PostUp` and `PostDown` commands
+    - Just the `PostUp` and `PostDown` commands.
 
 ## Step-by-Step
 ### Pre-Setup
@@ -10,26 +10,26 @@
 - Application and OS Image: Ubuntu
 - Key pair: Create new key pair
 - Network Settings:
-  - Select an existing security group: `homeassistant-sg`
+  - Select an existing security group: `homeassistant-sg`.
 - Launch instance
-  - *Take note of public ip address*
-  - Go to Security tab
-  - Click on security group
-  - Edit inbound rules
-  - Allow all traffic on your IP
+  - *Take note of public IP address*.
+  - Go to Security tab.
+  - Click on security group.
+  - Edit inbound rules.
+  - Allow all traffic on your IP.
 #### [Install Docker](https://docs.docker.com/engine/install/ubuntu/)
-1. SSH into EC2 instance
-    - Default user `ubuntu` (for now)
+1. SSH into EC2 instance.
+    - Default user `ubuntu` (for now).
 1. `sudo apt-get update`
 1. `sudo apt install -y docker.io`
 1. `sudo docker run hello-world`
-  - Test the installation
+  - Test the installation.
 ##### Notes
-- use `docker info` to find docker root directory
-- use `docker ps` to list docker images
-- use `docker inspect <image [homeassistant]>` to view information on an image
-  - this will show where the configuration files live
-  - this directory contains `configuration.yaml`, `scripts.yaml`, `automations.yaml`, `scenes.yaml`, etc
+- Use `docker info` to find docker root directory.
+- Use `docker ps` to list docker images.
+- Use `docker inspect <image [homeassistant]>` to view information on an image.
+  - This will show where the configuration files live.
+  - This directory contains `configuration.yaml`, `scripts.yaml`, `automations.yaml`, `scenes.yaml`, etc.
 #### [Install Home Assistant Container](https://www.home-assistant.io/installation/Linux#install-home-assistant-container)
 1. `sudo docker run -d \
   --name homeassistant \
@@ -39,18 +39,18 @@
   -v /homeassistantcontainer:/config \
   --network=host \
   ghcr.io/home-assistant/home-assistant:stable`
-    - This sets the time zone to Pacific
-    - This generates configuration files in `~/homeassistantcontainer/`
-1. Check successful installation: `http://<ec2-instance-public-ip>:8123`
+    - This sets the time zone to Pacific.
+    - This generates configuration files in `~/homeassistantcontainer/`.
+1. Check successful installation: `http://<ec2-instance-public-ip>:8123`.
 ##### Notes
-- use `script: !include_dir_list scripts/` to include all scripts in the `scripts/` directory
-- include `script default: !include scripts.yaml` to include the default script file
-  - still figuring out how to change default configuration
+- Use `script: !include_dir_list scripts/` to include all scripts in the `scripts/` directory.
+- Include `script default: !include scripts.yaml` to include the default script file.
+  - Still figuring out how to change default configuration.
 ### [Wireguard Setup](https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/)
 #### EC2 Instance: Endpoint A
 ##### Install Wireguard
 1. `sudo apt install wireguard`
-    - Or view alternate installations [here](https://www.wireguard.com/install/)
+    - Or view alternate installations [here](https://www.wireguard.com/install/).
 ##### Generate Wireguard Keys
 1. `mkdir wireguard-keys && cd wireguard-keys` (optional)
 1. `touch endpoint-a.key`
@@ -58,29 +58,29 @@
 1. `wg genkey > endpoint-a.key`
 1. `wg pubkey < endpoint-a.key > endpoint-a.pub`
 ##### Configure Wireguard on Endpoint A
-1. Make a file `/etc/wireguard/<wg-config-name>.conf`
-    - I'm naming mine `alexi.conf` to differentiate if there are different connections
-    - ` sudo chmod 600 /etc/wireguard/<wg config name>.conf`
+1. Make a file `/etc/wireguard/<wg-config-name>.conf`.
+    - I'm naming mine `alexi.conf` to differentiate if there are different connections.
+    - ` sudo chmod 600 /etc/wireguard/<wg config name>.conf`.
 1. Copy text into file:
 ```
   # /etc/wireguard/<wg-config-name>.conf
 
-  # local settings for Endpoint A
+  # Local settings for Endpoint A
   [Interface]
   PrivateKey = AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEE=
   Address = 10.0.0.1/32
   ListenPort = 51821
 
-  # remote settings for Host B
+  # Remote settings for Host B
   [Peer]
   PublicKey = fE/wdxzl0klVp/IR8UcaoGUMjqaWi3jAd7KzHKFS6Ds=
   Endpoint = <local-server-public-ip>:51822
   AllowedIPs = 192.168.0.0/24 # Whatever subnet devices are on
   ```
-  - `PrivateKey` should be set to the contents of `endpoint-a.key`
-  - `Peer` `PublicKey` should be set to the contents of `host-b.pub` (below)
-  - on a Raspberry Pi, the public IP can be found with `curl icanhazip.com`
-  - `ListenPort` and `Endpoint` port can be changed, so long as they are changed in the host config as well
+  - `PrivateKey` should be set to the contents of `endpoint-a.key`.
+  - `Peer` `PublicKey` should be set to the contents of `host-b.pub` (below).
+  - On a Raspberry Pi, the public IP can be found with `curl icanhazip.com`.
+  - `ListenPort` and `Endpoint` port can be changed, so long as they are changed in the host config as well.
 #### Start up Wireguard
 1. `sudo systemctl enable wg-quick@<wg-config-name>.service`
 1. `sudo systemctl start wg-quick@<wg-config-name>.service`
@@ -89,7 +89,7 @@
 #### Local Server: Host B
 ##### Install Wireguard
 1. `sudo apt install wireguard`
-    - Or view alternate installations [here](https://www.wireguard.com/install/)
+    - Or view alternate installations [here](https://www.wireguard.com/install/).
 ##### Generate Wireguard Keys
 1. `mkdir wireguard-keys && cd wireguard-keys` (optional)
 1. `touch host-b.key`
@@ -97,8 +97,8 @@
 1. `wg genkey > host-b.key`
 1. `wg pubkey < host-b.key > host-b.pub`
 ##### Configure Wireguard on Host B
-1. Make a file `/etc/wireguard/<wg-config-name>.conf`
-    - I'm naming mine `alexi.conf` to differentiate if there are different connections
+1. Make a file `/etc/wireguard/<wg-config-name>.conf`.
+    - I'm naming mine `alexi.conf` to differentiate if there are different connections.
     - ` sudo chmod 600 /etc/wireguard/<wg config name>.conf`
 1. Copy text into file:
 ```
@@ -110,15 +110,15 @@ PrivateKey = ABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFA=
 Address = 10.0.0.2/32
 ListenPort = 51822
 
-# remote settings for Endpoint A
+# Remote settings for Endpoint A
 [Peer]
 PublicKey = /TOE4TKtAqVsePRVR+5AA43HkAK5DSntkOCO7nYq5xU=
 AllowedIPs = 10.0.0.1/32
 ```
-  - `PrivateKey` should be set to the contents of `host-b.key`
-  - `Peer` `PublicKey` should be set to the contents of `endpoint-b.pub` (above)
+  - `PrivateKey` should be set to the contents of `host-b.key`.
+  - `Peer` `PublicKey` should be set to the contents of `endpoint-b.pub` (above).
 ##### Configure Routing on Host B
-1. add lines to configuration file:
+1. Add lines to configuration file:
 ```
 # IP forwarding
 PreUp = sysctl -w net.ipv4.ip_forward=1
@@ -148,13 +148,13 @@ PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACC
 # /etc/wireguard/wg0.conf
 # EC2 instance config
 
-# local settings for Endpoint A
+# Local settings for Endpoint A
 [Interface]
 PrivateKey = <Host A Private Key>
 Address = 10.0.0.1/32
 ListenPort = 51821
 
-# remote settings for Host B
+# Remote settings for Host B
 [Peer]
 PublicKey = <Endpoint B Public Key>
 Endpoint = <Local Server public IP>:51822
@@ -165,7 +165,7 @@ AllowedIPs = 192.168.0.0/24
 # /etc/wireguard/wg0.conf
 # Raspberry Pi config
 
-# local settings for Host B
+# Local settings for Host B
 [Interface]
 PrivateKey = <Host B Private Key>
 Address = 10.0.0.2/32
@@ -182,19 +182,19 @@ PostDown = iptables -t nat -D POSTROUTING ! -o wg0 -m mark --mark 0x30 -j MASQUE
 PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o enp2s0 -j MASQUERADE
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o enp2s0 -j MASQUERADE
 
-# remote settings for Endpoint A
+# Remote settings for Endpoint A
 [Peer]
 PublicKey = <Endpoint A Public Key>
 AllowedIPs = 10.0.0.1/32
 ```
 
 ### Notes
-- Need to add devices by IP in Home Assistant Dashboard
-- *can* `ping` RPi and local device IP from EC2
-- *cannot* `ping` EC2 private IP from RPi
-- *cannot* ping VPN addresses (`10.0.0.1/2`) from VPN devices
-  - But this seems to be as intended with NAT MASQUERADEing
-- seems that port forwarding needs to be enabled for the first connection when the service starts, but not after that
-- see [this note](https://github.com/brandondombrowsky/BastCastle/wiki/Wireguard-VPN-Setup#generate-wireguard-keys) for file setup when making wireguard keys
-- In the local (Pi) configuration file, make sure the set all instances of `wg0` to instead be the name of your config
-- Be aware that some routers reserve IP addresses (for example Xfinity `10.0.0.1`) and the tunnel configuration network may need to be changed
+- Need to add devices by IP in Home Assistant Dashboard.
+- *Can* `ping` RPi and local device IP from EC2.
+- *Cannot* `ping` EC2 private IP from RPi.
+- *Cannot* ping VPN addresses (`10.0.0.1/2`) from VPN devices.
+  - But this seems to be as intended with NAT MASQUERADEing.
+- Seems that port forwarding needs to be enabled for the first connection when the service starts, but not after that.
+- See [this note](https://github.com/brandondombrowsky/BastCastle/wiki/Wireguard-VPN-Setup#generate-wireguard-keys) for file setup when making Wireguard keys.
+- In the local (Pi) configuration file, make sure the set all instances of `wg0` to instead be the name of your config.
+- Be aware that some routers reserve IP addresses (for example Xfinity `10.0.0.1`) and the tunnel configuration network may need to be changed.
