@@ -19,3 +19,6 @@ Take a look [here](https://www.youtube.com/watch?v=h7SsPhEfNEI)
 This integration allows Home Assistant to run commands in Google Assistant.
 
 For example, "Hey Google, lock my front door".
+
+### Getting Data Responses
+Unfortunately, due to an error in the Google Assistant API, Home Assistant receive responses from Google Assistant queries. For example, saying "Hey Google, is my front door locked?" cannot receive a response. In order to handle this, there is a [custom integration](https://github.com/tronikos/google_assistant_sdk_custom). For this project, it is not necessary.
