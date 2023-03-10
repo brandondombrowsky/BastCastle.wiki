@@ -1,4 +1,4 @@
-See also [DuckDNS and HTTPS](https://github.com/brandondombrowsky/BastCastle/wiki/DuckDNS-and-HTTPS)
+In order to set up Google integration, Home Assistant must be deployed to an HTTPS (not the default HTTP) URL. See [DuckDNS and HTTPS](https://github.com/brandondombrowsky/BastCastle/wiki/DuckDNS-and-HTTPS)
 
 ## [Google Assistant Integration](https://www.home-assistant.io/integrations/google_assistant/)
 
