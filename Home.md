@@ -10,7 +10,7 @@ device use cases:
 - Dampers
 
 The scripting provides CI/CD integration, custom linting, and code for the aforementioned use cases. The
-Wiki includes instructions for editing user permissions in Home Assistant and a step-by-step guide to
+Wiki includes instructions for editing user permissions in HA and a step-by-step guide to
 setting up an EC2 instance with point-to-site VPN using Wiregaurd.
 
 ## Documentation
@@ -24,8 +24,8 @@ publicly accessible websites.
 - [Frenck's CI](https://github.com/frenck/home-assistant-config) - BastCastle uses Frenck's open-source CI pipeline setup.
 - [Google Assistant integration]( https://www.home-assistant.io/integrations/google_assistant/) - This HA site walks you through integration with Google Assistant.
 - [Home Assistant]( https://www.home-assistant.io/) - Learn all you need to know about HA before getting started.
-- [Raspberry Pi]( https://www.raspberrypi.com/) - host local VPN server for securely connected cloud to local network
-- [Wireguard]( https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/) - Keep your HA and AWS installation safe with point to site VPN setup.
+- [Raspberry Pi]( https://www.raspberrypi.com/) - Host local VPN server for securely connected cloud to local network.
+- [Wireguard]( https://www.procustodibus.com/blog/2020/11/wireguard-point-to-site-config/) - Keep your HA and AWS installation safe with point-to-site VPN setup.
 
 ### Products
 - [Zemismart Curtain Track](https://www.zemismart.com/products/-bcm500ds-tyw) - To carry blackout curtains.
