@@ -10,7 +10,7 @@ The physical view was made from a system engineer’s POV and indicates the phys
 ### Logical View
 The logical view of the BastCastle system deals with the functionality provided to the end user. The team used it to influence and test how the user interacts with the various systems.
 
-![image](https://user-images.githubusercontent.com/46425585/213957292-ab277d91-77d9-42b2-9ab2-ba3f4a4b9e91.png)
+![image](https://user-images.githubusercontent.com/46425585/225431755-0ac62a19-e0d8-4f9d-9031-a31b320e420c.png)
 
 ### Development View
 Also known as the implementation view, the development view depicts a system from the programmer’s POV in relation to software administration and management. The BastCastle team used it to guide various programming decisions.
