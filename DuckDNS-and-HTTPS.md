@@ -1,8 +1,6 @@
 ## DuckDNS Setup
 Simply navigate to [DuckDNS](https://www.duckdns.org/), set up a subdomain, and give it the IP address of the EC2 instance.
 
-ToDo: more?; EC2 settings
-
 ## HTTPS Setup
 To set up HTTPS, SSL certificates are required. Take a look at one way to generate them [here](https://community.home-assistant.io/t/certificate-for-ssl-tls-via-domain-ownership/196968).
 
