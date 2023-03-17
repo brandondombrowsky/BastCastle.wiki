@@ -34,11 +34,7 @@ publicly accessible websites.
 - [Dampers](https://suncourt.com/collections/automated-airflow-control-dampers/products/zonemaster-adjustable-motorized-damper-zo206) - To regulate HVAC systems.
 - [Lights](https://www.philips-hue.com/en-us) - To practice with.
 
-### Product Demo Videos ---> ToDo: add video links of our work!
-- [Curtains]()
-- [Lights]()
-- [Dampers (Manufacturer Install Video)](https://www.youtube.com/watch?v=ZSxEgMHDpzg)
-    - [Smart Plugs](https://www.kasasmart.com/us/products/smart-plugs)
-- [Lock]()
+### Project Demo Video
+- [Presentation]() --> on the way.
 
 Browse the Wiki for additional specifications on how to consume the elements within the repository.
