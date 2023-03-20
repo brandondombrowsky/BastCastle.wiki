@@ -35,6 +35,6 @@ publicly accessible websites.
 - [Lights](https://www.philips-hue.com/en-us) - To practice with.
 
 ### Project Demo Video
-- [Presentation]() --> on the way
+- [Presentation](https://docs.google.com/presentation/d/1Xy0d7laZE23c7XJkFDKY3LP3MBOSKaBxUou-NqMSRGI/edit#slide=id.p)
 
 Browse the Wiki for additional specifications on how to consume the elements within the repository.
